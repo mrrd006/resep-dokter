@@ -776,15 +776,15 @@
 
                 <div>
                     <div class="identity-label">
-                        NOMOR REKAM MEDIS
+                        STATUS AKUN
                     </div>
 
                     <div class="identity-number">
-                        {{ $pasien?->nomor_rm ?? 'Belum tersedia' }}
+                        AKUN PASIEN AKTIF
                     </div>
 
                     <div class="identity-caption">
-                        Identitas rekam medis pasien
+                        Profil Anda terhubung dengan layanan RS ANDALUCIA
                     </div>
                 </div>
 

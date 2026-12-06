@@ -415,13 +415,7 @@
             </div>
         </div>
 
-        <div class="summary-card">
-            <div class="summary-label">Nomor Rekam Medis</div>
 
-            <div class="summary-value" style="font-size:14px">
-                {{ $pasien->nomor_rm }}
-            </div>
-        </div>
 
     </div>
 
